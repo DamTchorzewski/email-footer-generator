@@ -1,6 +1,6 @@
 {
   "name": "email-footer-generator",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Open-source e-mail signature studio: bulletproof table HTML for Gmail, Outlook and Apple Mail, a live client simulator with dark mode, a compatibility linter and team bulk export, all in your browser.",
   "author": "DamReboot IT Damian Chabracki",
   "license": "MIT",
