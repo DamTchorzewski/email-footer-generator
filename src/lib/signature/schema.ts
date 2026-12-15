@@ -104,6 +104,8 @@ export const ctaSchema = z
 
 export const styleSchema = z
   .object({
+    /** The ready palette the colours came from (palettes.ts), or "custom". The colours below are what compiles. */
+    palette: z.string().max(40).catch("custom").default("custom"),
     primary: color("#5a3ee8"),
     text: color("#1f2937"),
     muted: color("#6b7280"),
@@ -175,6 +177,7 @@ export function parseSignature(input: unknown): Signature {
 export function sampleSignature(assetBase: string): Signature {
   return parseSignature({
     template: "classic",
+    style: { palette: "footmark" },
     person: {
       name: "Maya Lindqvist",
       title: "Head of Product Design",

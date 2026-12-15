@@ -33,7 +33,7 @@ export function teamFiles(
   const people = rows.map((row) => applyRow(design, row));
   const names = fileNames(people.map((p) => p.person.name));
   const files: TeamFile[] = [];
-  const links = ["name,email,file,preview_link"];
+  const links = ["name,email,palette,file,preview_link"];
   const cards: string[] = [];
 
   people.forEach((person, i) => {
@@ -41,7 +41,11 @@ export function teamFiles(
     const compiled = compileSignature(person, { assetBase: options.assetBase });
     files.push({ path: file, content: compiled.document });
     const link = shareUrl(options.appUrl, person);
-    links.push([person.person.name, person.contact.email, file, link].map(csvCell).join(","));
+    links.push(
+      [person.person.name, person.contact.email, person.style.palette, file, link]
+        .map(csvCell)
+        .join(","),
+    );
     cards.push(
       `<section><h2>${escapeHtml(person.person.name)}</h2><p><a href="${escapeHtml(file)}">${escapeHtml(file)}</a> · <a href="${escapeHtml(link)}">Open in ${escapeHtml(options.productName)}</a></p><div class="sig">${compiled.fragment}</div></section>`,
     );
