@@ -5,17 +5,15 @@ What is set by hand on GitHub for `DamTchorzewski/email-footer-generator`, as an
 
 ## About
 
-- **Description:** `Footmark: open-source e-mail signature studio: table HTML for Gmail, Outlook and Apple Mail, a
-live client and dark-mode simulator, a compatibility linter, a UTM builder and team CSV-to-ZIP export, in your
-browser.` (set on 2026-12-15)
+- **Description:** `Email signature generator with Gmail and Outlook-ready HTML, dark-mode preview and team CSV export. React PWA.` (set on 2026-12-15)
 - **Topics (15):** `email-signature`, `email-signature-generator`, `html-email`, `outlook`, `gmail`, `apple-mail`,
   `dark-mode`, `utm`, `csv`, `react`, `typescript`, `vite`, `tailwindcss`, `zustand`, `open-source` (set on
   2026-12-15)
-- **Website:** not set yet; `https://email-footer-generator.damreboot.pl` after the Firebase deploy.
+- **Website:** `https://email-footer-generator.damreboot.pl`
 
 ```bash
 gh repo edit DamTchorzewski/email-footer-generator \
-  --description "Footmark: open-source e-mail signature studio: table HTML for Gmail, Outlook and Apple Mail, a live client and dark-mode simulator, a compatibility linter, a UTM builder and team CSV-to-ZIP export, in your browser." \
+  --description "Email signature generator with Gmail and Outlook-ready HTML, dark-mode preview and team CSV export. React PWA." \
   --add-topic email-signature,email-signature-generator,html-email,outlook,gmail,apple-mail,dark-mode,utm,csv,react,typescript,vite,tailwindcss,zustand,open-source
 # after the Firebase deploy:
 gh repo edit DamTchorzewski/email-footer-generator --homepage https://email-footer-generator.damreboot.pl
