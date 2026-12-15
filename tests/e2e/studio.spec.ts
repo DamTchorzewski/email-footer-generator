@@ -1,10 +1,10 @@
 import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
-import { openStudio, preview } from "./helpers";
+import { openSection, openStudio, preview } from "./helpers";
 
 test("editing a field updates the preview, and undo brings it back", async ({ page }) => {
   await openStudio(page);
-  await page.getByRole("tab", { name: /Content/ }).click();
+  await openSection(page, "Content");
   const name = page.getByLabel("Full name");
   await name.fill("Ola Nowak");
   await expect(preview(page).getByText("Ola Nowak")).toBeVisible();
@@ -32,7 +32,7 @@ test("the compatibility check shows the size and passes for the sample", async (
 
 test("tracking labels reach the links in the signature", async ({ page }) => {
   await openStudio(page);
-  await page.getByRole("tab", { name: "UTM" }).click();
+  await openSection(page, "UTM");
   await page.getByLabel("Add tracking labels to links").click();
   await page.getByLabel("Source (utm_source)").fill("email-signature");
   await expect(page.getByTestId("utm-example")).toContainText("utm_source=email-signature");
@@ -51,9 +51,10 @@ test("a shared link opens the same design", async ({ page, context, browserName 
   test.skip(browserName !== "chromium", "clipboard permissions");
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await openStudio(page);
-  await page.getByRole("tab", { name: /Content/ }).click();
+  await openSection(page, "Content");
   await page.getByLabel("Full name").fill("Shared Person");
-  await page.getByRole("button", { name: "Copy share link" }).click();
+  await page.getByRole("button", { name: "Export" }).click();
+  await page.getByRole("menuitem", { name: "Copy share link" }).click();
   await expect(page.getByRole("status")).toContainText("Link copied");
   const link = await page.evaluate(() => navigator.clipboard.readText());
   expect(link).toContain("#s=");
@@ -75,7 +76,7 @@ test("copy signature puts HTML and text on the clipboard", async ({ page, contex
 
 test("a team CSV becomes a ZIP of signatures", async ({ page }) => {
   await openStudio(page);
-  await page.getByRole("tab", { name: /Team CSV/ }).click();
+  await openSection(page, "Team CSV");
   await page.getByTestId("team-csv-input").setInputFiles({
     name: "team.csv",
     mimeType: "text/csv",
@@ -96,10 +97,32 @@ test("a team CSV becomes a ZIP of signatures", async ({ page }) => {
 test("the design can be saved and downloaded as .html", async ({ page }) => {
   await openStudio(page);
   const download = page.waitForEvent("download");
-  await page.getByRole("button", { name: "Download .html" }).click();
+  await page.getByRole("button", { name: "Export" }).click();
+  await page.getByRole("menuitem", { name: "Download .html" }).click();
   expect((await download).suggestedFilename()).toBe("maya-lindqvist.html");
-  await page.getByRole("button", { name: "Saved designs" }).click();
-  await page.getByLabel("Name").fill("First try");
+  await page.getByRole("button", { name: "Export" }).click();
+  await page.getByRole("menuitem", { name: "Saved designs and files" }).click();
+  await page.getByRole("dialog").getByLabel("Name").fill("First try");
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByRole("dialog")).toContainText("First try");
+});
+
+test("a ready palette colours the signature, and a hand-picked colour makes it custom", async ({
+  page,
+}) => {
+  await openStudio(page);
+  await openSection(page, "Styling");
+  const palettes = page.getByTestId("palettes");
+  await palettes.getByRole("radio", { name: "Ocean blue" }).click();
+  await expect(palettes.getByRole("radio", { name: "Ocean blue" })).toHaveAttribute(
+    "aria-checked",
+    "true",
+  );
+  await expect(preview(page).locator('[style*="#1d4ed8"]').first()).toBeAttached();
+  await palettes.getByRole("radio", { name: "Ocean blue" }).press("ArrowRight");
+  await expect(palettes.getByRole("radio", { name: "Forest green" })).toBeFocused();
+  await expect(preview(page).locator('[style*="#15803d"]').first()).toBeAttached();
+  await page.getByLabel("Accent", { exact: true }).fill("#123456");
+  await expect(palettes).toContainText("Custom colours");
+  await expect(palettes.getByRole("radio", { checked: true })).toHaveCount(0);
 });

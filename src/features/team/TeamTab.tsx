@@ -8,6 +8,10 @@ import { toast } from "../export/toast-store";
 import { Group } from "../studio/fields";
 import { downloadTeamZip } from "./team-export";
 
+/** Short lists, so the page has one scroll and no scroll box inside it. */
+const SHOWN_PEOPLE = 12;
+const SHOWN_PROBLEMS = 8;
+
 /** Team export: a CSV of people in, a ZIP of their signatures and preview links out. All in the browser. */
 export function TeamTab() {
   const { csv, fileName, setCsv, clear } = useTeam();
@@ -89,20 +93,23 @@ export function TeamTab() {
             </p>
           </div>
           {csv.problems.length > 0 && (
-            <ul className="flex max-h-40 flex-col gap-1 overflow-y-auto text-xs text-warn">
-              {csv.problems.map((p) => (
+            <ul className="flex flex-col gap-1 text-xs text-warn">
+              {csv.problems.slice(0, SHOWN_PROBLEMS).map((p) => (
                 <li key={`${p.line}-${p.message}`}>
                   Line {p.line}: {p.message}
                 </li>
               ))}
+              {csv.problems.length > SHOWN_PROBLEMS && (
+                <li>…and {csv.problems.length - SHOWN_PROBLEMS} more lines.</li>
+              )}
             </ul>
           )}
           {csv.ignoredColumns.length > 0 && (
             <p className="text-xs text-faint">Columns not used: {csv.ignoredColumns.join(", ")}.</p>
           )}
           {csv.rows.length > 0 && (
-            <ul className="flex max-h-56 flex-col divide-y divide-line overflow-y-auto rounded-xl border border-line text-sm">
-              {csv.rows.map((r) => (
+            <ul className="flex flex-col divide-y divide-line rounded-xl border border-line text-sm">
+              {csv.rows.slice(0, SHOWN_PEOPLE).map((r) => (
                 <li key={r.line} className="flex justify-between gap-3 px-3 py-2">
                   <span className="truncate">{r.values.name}</span>
                   <span className="truncate text-dim">
@@ -110,6 +117,11 @@ export function TeamTab() {
                   </span>
                 </li>
               ))}
+              {csv.rows.length > SHOWN_PEOPLE && (
+                <li className="px-3 py-2 text-dim">
+                  …and {csv.rows.length - SHOWN_PEOPLE} more, all in the ZIP.
+                </li>
+              )}
             </ul>
           )}
           <Button

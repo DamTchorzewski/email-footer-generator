@@ -1,7 +1,7 @@
-import { FileDown, FileUp, History, RotateCcw, Save, Trash2 } from "lucide-react";
+import { FileDown, FileUp, RotateCcw, Save, Trash2 } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Input, Label } from "@/components/ui/input";
 import { fromConfigJson, toConfigJson } from "@/lib/share/config-file";
 import { addVersion, loadVersions, saveVersions, type SavedVersion } from "@/lib/share/versions";
@@ -9,8 +9,8 @@ import { useStudio } from "@/state/store";
 import { download } from "./files";
 import { toast } from "./toast-store";
 
-/** Saved designs in this browser, plus the JSON file to move a design to another computer. */
-export function VersionsDialog() {
+/** Saved designs in this browser, plus the JSON file to move a design to another computer. Mounted when open. */
+export function VersionsDialog({ onClose }: { onClose: () => void }) {
   const signature = useStudio((s) => s.signature);
   const replace = useStudio((s) => s.replace);
   const [list, setList] = useState<SavedVersion[]>(() => loadVersions(localStorage));
@@ -23,12 +23,7 @@ export function VersionsDialog() {
   };
 
   return (
-    <Dialog onOpenChange={(open) => open && setList(loadVersions(localStorage))}>
-      <DialogTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <History aria-hidden /> Saved designs
-        </Button>
-      </DialogTrigger>
+    <Dialog open onOpenChange={(open) => !open && onClose()}>
       <DialogContent title="Saved designs" description="Kept in this browser only.">
         <form
           className="flex items-end gap-2"

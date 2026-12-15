@@ -21,7 +21,7 @@ test("each client and the dark mode change the preview", async ({ page }) => {
     await expect(page.getByTestId("mail-window")).toContainText(name);
     await expect(preview(page).getByText("Maya Lindqvist")).toBeVisible();
   }
-  await page.getByRole("radio", { name: "Dark" }).click();
+  await page.getByLabel("Colour scheme").getByRole("radio", { name: "Dark" }).click();
   const background = await preview(page)
     .locator("body")
     .evaluate((el) => getComputedStyle(el).backgroundColor);
