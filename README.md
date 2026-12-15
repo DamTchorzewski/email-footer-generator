@@ -9,8 +9,10 @@ whole team from one CSV, with no account, no badge and no upload.**
 [![React 19](https://img.shields.io/badge/React-19-149eca?style=flat&logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 
-> **Status:** in development and private until `v1.0.0` ([docs/status.md](docs/status.md)). Screenshots and the live
-> demo link arrive with the launch.
+> **Status:** `1.0.0` is prepared and the repository stays private until the launch
+> ([docs/status.md](docs/status.md)). The live demo link arrives with the launch.
+
+<img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, the accent colour changes, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="880" />
 
 ## Features
 
@@ -32,6 +34,14 @@ whole team from one CSV, with no account, no badge and no upload.**
   file, a share link that holds the whole design, saved designs in this browser, JSON import and export.
 - **Images**: a link check with the real size and a retina hint, and a cropper that saves a 2x PNG to host yourself.
 - **Paste guides** for Gmail, Outlook New, Outlook Classic, Apple Mail and Thunderbird; undo and redo; WCAG 2.2 AA.
+
+![The studio: layouts on the left, the compatibility check and the Gmail preview on the right](docs/images/screenshot-studio.png)
+
+| Team CSV and Outlook Classic                                                                      | Dark mode in three kinds of clients                                                          |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| ![Five people loaded from a CSV, the preview in Outlook Classic](docs/images/screenshot-team.png) | ![Apple Mail, Outlook and the Gmail app in dark mode](docs/images/screenshot-dark-modes.png) |
+
+All names, addresses and numbers in the pictures are invented.
 
 ### Compared with other signature generators
 
