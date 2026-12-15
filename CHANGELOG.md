@@ -17,10 +17,18 @@ follow [SemVer](https://semver.org).
 - **simulator:** Show the signature in a live client simulator
 - **bulk:** Turn a team CSV into a ZIP of signatures and preview links
 - **studio:** Build the studio, compatibility check, exports and dark-mode compare
+- **palettes:** Add contrast-checked colour palettes for the signature
+- **studio:** One page scroll with a pinned section nav, palette picker and export menu
+
+### Performance
+
+- **studio:** Load the rarely used tabs on demand and keep the CSP quiet
 
 ### Documentation
 
 - Add comprehensive README and GitHub Actions deployment
 - **plan:** Plan the rebuild into an open-source signature studio in milestones
 - Name the app Footmark and write the README, status and repository notes
+- Add screenshots, the hero GIF, the social preview and the launch checks
+- Redo the screenshots and the hero GIF with palettes and the one-scroll studio
 
