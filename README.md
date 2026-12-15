@@ -12,10 +12,12 @@ whole team from one CSV, with no account, no badge and no upload.**
 > **Status:** `1.0.0` is prepared and the repository stays private until the launch
 > ([docs/status.md](docs/status.md)). The live demo link arrives with the launch.
 
-<img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, the accent colour changes, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="880" />
+<img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, two colour palettes are tried, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="840" />
 
 ## Features
 
+- **Colour palettes**: seven ready palettes checked for WCAG AA contrast in light and in every dark mode, or your own
+  colours; a team CSV can give each person a palette.
 - **Six layouts** built from nested `role="presentation"` tables with inline styles: classic, vertical, compact,
   corporate with a banner, big logo, modern with an accent bar.
 - **Everything a signature needs**: name, title, department, pronouns, photo, phones, e-mail, website, address,
@@ -35,7 +37,9 @@ whole team from one CSV, with no account, no badge and no upload.**
 - **Images**: a link check with the real size and a retina hint, and a cropper that saves a 2x PNG to host yourself.
 - **Paste guides** for Gmail, Outlook New, Outlook Classic, Apple Mail and Thunderbird; undo and redo; WCAG 2.2 AA.
 
-![The studio: layouts on the left, the compatibility check and the Gmail preview on the right](docs/images/screenshot-studio.png)
+![The studio: section nav, layouts, and the compatibility check with the Gmail preview pinned on the right](docs/images/screenshot-studio.png)
+
+![Colour palettes: Ocean blue picked, the signature in Outlook Classic](docs/images/screenshot-palettes.png)
 
 | Team CSV and Outlook Classic                                                                      | Dark mode in three kinds of clients                                                          |
 | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
