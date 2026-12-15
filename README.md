@@ -1,18 +1,27 @@
-# Footmark
+<p align="center">
+  <img src="docs/images/logo.svg" alt="" width="56" height="56">
+</p>
 
-**An open-source e-mail signature studio that runs in your browser: table HTML that holds together in Gmail, Outlook
-and Apple Mail, a live client simulator with three kinds of dark mode, a compatibility check and signatures for a
-whole team from one CSV, with no account, no badge and no upload.**
+<h1 align="center">Footmark</h1>
 
-[![CI](https://github.com/DamTchorzewski/email-footer-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/DamTchorzewski/email-footer-generator/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
-[![React 19](https://img.shields.io/badge/React-19-149eca?style=flat&logo=react&logoColor=white)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+<p align="center"><b>An e-mail signature studio that runs in your browser.</b><br>
+Table HTML that holds together in Gmail, Outlook and Apple Mail, a live client simulator with dark modes, a compatibility check and signatures for a whole team from one CSV. No account, no watermark, no upload.</p>
+
+<p align="center">
+  <a href="https://github.com/DamTchorzewski/email-footer-generator/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/DamTchorzewski/email-footer-generator/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="https://github.com/DamTchorzewski/email-footer-generator/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/DamTchorzewski/email-footer-generator?style=flat&color=7c5cff&include_prereleases"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-7c5cff?style=flat"></a>
+  <a href="https://react.dev"><img alt="React 19" src="https://img.shields.io/badge/React-19-7c5cff?style=flat"></a>
+  <a href="https://www.typescriptlang.org"><img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-7c5cff?style=flat"></a>
+  <img alt="PWA offline" src="https://img.shields.io/badge/PWA-offline-7c5cff?style=flat">
+</p>
+
+<p align="center">
+  <img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, two colour palettes are tried, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="860">
+</p>
 
 > **Status:** `1.0.0` is prepared and the repository stays private until the launch
 > ([docs/status.md](docs/status.md)). The live demo link arrives with the launch.
-
-<img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, two colour palettes are tried, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="840" />
 
 ## Features
 
