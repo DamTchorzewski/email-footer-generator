@@ -21,6 +21,22 @@ gh repo edit DamTchorzewski/email-footer-generator \
 gh repo edit DamTchorzewski/email-footer-generator --homepage https://email-footer-generator.damreboot.pl
 ```
 
+## Deploy to Firebase Hosting (keyless)
+
+The deploy logs in without any JSON key (the Google organisation blocks key creation): GitHub Actions trades its
+OIDC token for a short-lived token of a deploy service account (Workload Identity Federation). One-time owner steps:
+
+1. In Google Cloud Shell run `reops/.scratch/firebase-keyless-setup.sh` with this repository's values:
+   `PROJECT_ID="damreboot-footmark"`, `REPO="email-footer-generator"`, `EXTRA_ROLE=""`. It prints three values.
+2. In Settings → Environments → `production` (deployment branches: `main` only) set three **variables** (none is a
+   secret):
+   - `FIREBASE_PROJECT` = `damreboot-footmark`
+   - `GCP_SERVICE_ACCOUNT` = the deploy service account e-mail printed by the script
+   - `GCP_WORKLOAD_IDENTITY_PROVIDER` = the provider path printed by the script
+
+The custom domain `email-footer-generator.damreboot.pl` is already connected in Firebase Hosting and serves with a
+valid certificate. The first deploy runs on the release push to `main`.
+
 ## Before going public (v1.0.0)
 
 - [x] Secret scan of the whole history (`gitleaks git --log-opts=--all`), clean on 2026-12-15; CI repeats it.
