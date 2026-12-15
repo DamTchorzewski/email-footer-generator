@@ -1,5 +1,6 @@
-import { Monitor, Moon, Smartphone, Sun } from "lucide-react";
+import { Contrast, Monitor, Moon, Smartphone, Sun } from "lucide-react";
 import { useMemo } from "react";
+import { Switch } from "@/components/ui/switch";
 import { ToggleGroup, ToggleItem } from "@/components/ui/toggle-group";
 import { PRODUCT_NAME } from "@/config/product";
 import { cn } from "@/lib/utils";
@@ -7,12 +8,14 @@ import { useStudio } from "@/state/store";
 import { useView, type ClientId, type Device } from "@/state/view";
 import { useCompiled } from "../useCompiled";
 import { CLIENTS, clientProfile, renderForClient } from "./clients";
+import { DarkCompare } from "./DarkCompare";
 import { messageDocument, SAMPLE_MESSAGE } from "./message";
 import { SignatureFrame } from "./SignatureFrame";
 
 /** The live client simulator: the signature under an invented e-mail, as each client would show it. */
 export function Simulator() {
-  const { client, device, dark, setClient, setDevice, setDark } = useView();
+  const { client, device, dark, compareDark, setClient, setDevice, setDark, setCompareDark } =
+    useView();
   const { preview } = useCompiled();
   const sender = useStudio((s) => s.signature.person);
   const email = useStudio((s) => s.signature.contact.email);
@@ -24,8 +27,8 @@ export function Simulator() {
 
   return (
     <section aria-labelledby="simulator-title" className="flex min-w-0 flex-col gap-3">
-      <h2 id="simulator-title" className="sr-only">
-        Client simulator
+      <h2 id="simulator-title" className="text-lg font-semibold tracking-tight">
+        Live preview in e-mail apps
       </h2>
       <div className="flex flex-wrap items-center gap-2">
         <ToggleGroup
@@ -66,6 +69,10 @@ export function Simulator() {
             <Moon aria-hidden /> Dark
           </ToggleItem>
         </ToggleGroup>
+        <label className="ml-auto inline-flex items-center gap-2 text-xs font-medium text-dim">
+          <Contrast aria-hidden className="size-3.5" /> Compare dark modes
+          <Switch checked={compareDark} onCheckedChange={setCompareDark} />
+        </label>
       </div>
       <p className="text-xs text-dim" data-testid="client-note">
         {profile.note}
@@ -114,6 +121,7 @@ export function Simulator() {
           title={`Signature preview in ${profile.label}, made with ${PRODUCT_NAME}`}
         />
       </div>
+      <DarkCompare />
     </section>
   );
 }

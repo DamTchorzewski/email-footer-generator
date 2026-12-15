@@ -15,7 +15,7 @@
   --color-line-strong: #33406a;
   --color-fg: #e7eaf3;
   --color-dim: #9aa3bb;
-  --color-faint: #6b7594;
+  --color-faint: #8590ad;
   --color-violet: #7c5cff;
   --color-violet-soft: #a594ff;
   --color-teal: #2dd4bf;
@@ -30,6 +30,10 @@
   }
   body {
     @apply bg-bg font-sans text-fg antialiased;
+    background-image:
+      radial-gradient(900px 500px at 85% -10%, rgb(124 92 255 / 0.12), transparent 70%),
+      radial-gradient(700px 400px at 10% 110%, rgb(45 212 191 / 0.06), transparent 70%);
+    background-attachment: fixed;
   }
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-teal;
