@@ -1,15 +1,13 @@
-# Email Footer Generator plan
+# Footmark plan
 
 Roadmap from the old private three-template page (one company's footer, Base64 images) to the public `v1.0.0` of an
-open-source signature studio, written on 2026-12-15. Each architecture choice is an ADR in [adr/](adr/); what works
-today is in [status.md](status.md). Standards: `reops/standards/` (above all `open-source.md`, `git.md`, `env.md`,
+open-source signature studio, written on 2026-12-15. What works today is in [status.md](status.md). Standards: `reops/standards/` (above all `open-source.md`, `git.md`, `env.md`,
 `workflows.md`, `testing.md`, `accessibility.md`). Agreed spec: `reops/.scratch/email-footer-generator-spec.md` plus
 the owner's 2026 list in `reops/.scratch/design-concepts/README.md`.
 
 ## Product
 
-**Email Footer Generator** (working name, kept in one constant: `src/config/product.ts`; the suggested "SigCraft" is
-taken by a paid signature generator, the owner picks the final name) builds e-mail signatures that survive real
+**Footmark** (the app name, kept in one constant: `src/config/product.ts`; the repository keeps its name) builds e-mail signatures that survive real
 clients: nested tables, inline styles, MSO conditional comments, `width`/`height` on every image, no Base64, dark-mode
 CSS inside the HTML. It shows the result in a live simulator of Gmail, Outlook New, Outlook Classic and Apple Mail
 (desktop and mobile, light and three kinds of dark mode), lints it for the rules that break signatures, and exports

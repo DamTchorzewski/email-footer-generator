@@ -1,0 +1,82 @@
+# Footmark
+
+**An open-source e-mail signature studio that runs in your browser: table HTML that holds together in Gmail, Outlook
+and Apple Mail, a live client simulator with three kinds of dark mode, a compatibility check and signatures for a
+whole team from one CSV, with no account, no badge and no upload.**
+
+[![CI](https://github.com/DamTchorzewski/email-footer-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/DamTchorzewski/email-footer-generator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
+[![React 19](https://img.shields.io/badge/React-19-149eca?style=flat&logo=react&logoColor=white)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+
+> **Status:** in development and private until `v1.0.0` ([docs/status.md](docs/status.md)). Screenshots and the live
+> demo link arrive with the launch.
+
+## Features
+
+- **Six layouts** built from nested `role="presentation"` tables with inline styles: classic, vertical, compact,
+  corporate with a banner, big logo, modern with an accent bar.
+- **Everything a signature needs**: name, title, department, pronouns, photo, phones, e-mail, website, address,
+  company logo and numbers (NIP, KRS, VAT), seven social profiles, a call-to-action button, small print.
+- **Live client simulator**: Gmail, Outlook New, Outlook Classic (Word engine) and Apple Mail, desktop and mobile,
+  light and dark.
+- **Dark-mode simulator**: Apple Mail (honours the signature's own colours), Outlook (partial inversion) and the Gmail
+  app (full inversion) side by side.
+- **Compatibility check**: size against Gmail's 102 KB clipping limit, Outlook Word-engine rules (rounded corners,
+  background images, flex, SVG, WebP, missing image sizes), pasted image data, width over 600 px, missing `alt`,
+  unsafe links; each rule names the clients it protects.
+- **Team export**: fill in the CSV template, load it, download a ZIP with one HTML file per person, a gallery and
+  `links.csv` with each person's preview link. The file is read in your browser.
+- **UTM builder**: tracking labels for the website, the button and (optionally) social links, with presets.
+- **Export and sharing**: one-click copy for signature editors (HTML and plain text), raw or smallest HTML, a `.html`
+  file, a share link that holds the whole design, saved designs in this browser, JSON import and export.
+- **Images**: a link check with the real size and a retina hint, and a cropper that saves a 2x PNG to host yourself.
+- **Paste guides** for Gmail, Outlook New, Outlook Classic, Apple Mail and Thunderbird; undo and redo; WCAG 2.2 AA.
+
+### Compared with other signature generators
+
+|                           | Footmark             | Typical free generator  | Paid services (per user) |
+| ------------------------- | -------------------- | ----------------------- | ------------------------ |
+| Account                   | none                 | usually required        | required                 |
+| "Made with" badge         | none                 | often                   | none                     |
+| Your data                 | stays in the browser | stored on their servers | stored on their servers  |
+| Outlook Word-engine check | yes                  | rarely                  | sometimes                |
+| Dark-mode preview         | three kinds          | rarely                  | sometimes                |
+| Team from a CSV           | yes, free            | no                      | yes, paid                |
+| Source code               | open, MIT            | closed                  | closed                   |
+
+## Quick start
+
+Requirements: Node.js 22.12+ and pnpm 11.
+
+```bash
+pnpm install
+pnpm dev          # http://localhost:5189
+pnpm check        # format, lint, types, unit tests
+pnpm test:e2e     # Playwright + axe, desktop and mobile, against the production build
+```
+
+Optional settings are listed in [.env.example](.env.example) (names only); the app needs none to run.
+
+## How it works
+
+The compiler ([src/lib/signature/compile.ts](src/lib/signature/compile.ts)) is a pure function from a design to
+e-mail-safe HTML: escaped values, only `https`, `http`, `mailto` and `tel` links, `width` and `height` on every image,
+MSO conditional comments for Outlook Classic and `prefers-color-scheme` rules for dark mode. The linter and the client
+transforms ([src/lib/lint](src/lib/lint), [src/lib/simulate](src/lib/simulate)) are pure too and unit-tested with
+snapshots per layout and per client. Icons are PNG files from this repository served by jsDelivr. The plan and the
+architecture are in [docs/plan.md](docs/plan.md).
+
+## Privacy
+
+Footmark has no server. Designs are kept in your browser's local storage, team lists only in memory, photos are cropped
+on a canvas; a share link keeps the design in the part of the address after `#`, which browsers never send.
+
+## Contributing
+
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md), the [code of conduct](.github/CODE_OF_CONDUCT.md) and the
+[security policy](.github/SECURITY.md).
+
+## License
+
+[MIT](LICENSE) © DamReboot IT Damian Chabracki

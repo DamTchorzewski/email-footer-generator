@@ -5,7 +5,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Email Footer Generator version
+      label: Footmark version
       description: Shown in Settings → About, or the release you use. The live demo is the latest release.
       placeholder: v1.0.0
     validations:
