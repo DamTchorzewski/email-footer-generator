@@ -13,6 +13,7 @@ import {
 } from "@/lib/signature/schema";
 import { useStudio } from "@/state/store";
 import { ColorField, Group, RangeField, SwitchField } from "./fields";
+import { PalettePicker } from "./PalettePicker";
 
 const SHAPE_LABELS: Record<AvatarShape, string> = {
   square: "Square",
@@ -31,35 +32,40 @@ export function StyleTab() {
   const dark = useStudio((s) => s.signature.dark);
   const company = useStudio((s) => s.signature.company);
   const patch = useStudio((s) => s.patch);
+  const setColor = useStudio((s) => s.setColor);
 
   return (
     <div className="flex flex-col gap-8">
-      <Group title="Colours">
+      <Group title="Colour palette">
+        <PalettePicker />
+      </Group>
+
+      <Group title="Fine-tune colours">
         <div className="grid grid-cols-2 gap-3">
           <ColorField
             label="Accent"
             value={style.primary}
-            onChange={(primary) => patch("style", { primary })}
+            onChange={(v) => setColor("style", "primary", v)}
           />
           <ColorField
             label="Text"
             value={style.text}
-            onChange={(text) => patch("style", { text })}
+            onChange={(v) => setColor("style", "text", v)}
           />
           <ColorField
             label="Secondary text"
             value={style.muted}
-            onChange={(muted) => patch("style", { muted })}
+            onChange={(v) => setColor("style", "muted", v)}
           />
           <ColorField
             label="Links"
             value={style.link}
-            onChange={(link) => patch("style", { link })}
+            onChange={(v) => setColor("style", "link", v)}
           />
           <ColorField
             label="Dividers"
             value={style.divider}
-            onChange={(divider) => patch("style", { divider })}
+            onChange={(v) => setColor("style", "divider", v)}
           />
         </div>
       </Group>
@@ -197,27 +203,27 @@ export function StyleTab() {
             <ColorField
               label="Dark: accent"
               value={dark.primary}
-              onChange={(primary) => patch("dark", { primary })}
+              onChange={(v) => setColor("dark", "primary", v)}
             />
             <ColorField
               label="Dark: text"
               value={dark.text}
-              onChange={(text) => patch("dark", { text })}
+              onChange={(v) => setColor("dark", "text", v)}
             />
             <ColorField
               label="Dark: secondary text"
               value={dark.muted}
-              onChange={(muted) => patch("dark", { muted })}
+              onChange={(v) => setColor("dark", "muted", v)}
             />
             <ColorField
               label="Dark: links"
               value={dark.link}
-              onChange={(link) => patch("dark", { link })}
+              onChange={(v) => setColor("dark", "link", v)}
             />
             <ColorField
               label="Dark: dividers"
               value={dark.divider}
-              onChange={(divider) => patch("dark", { divider })}
+              onChange={(v) => setColor("dark", "divider", v)}
             />
           </div>
         )}

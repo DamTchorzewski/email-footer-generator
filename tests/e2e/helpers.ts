@@ -56,3 +56,11 @@ export async function openStudio(page: Page, path = "/"): Promise<void> {
   await page.goto(path);
   await expect(page.locator("h1")).toBeVisible();
 }
+
+/** Opens a studio section: a link of the section nav on wide screens, a tab on narrower ones. */
+export async function openSection(page: Page, name: string): Promise<void> {
+  const nav = page.getByRole("navigation", { name: "Studio sections" });
+  const pattern = new RegExp(`^${name}`);
+  if (await nav.isVisible()) await nav.getByRole("link", { name: pattern }).click();
+  else await page.getByRole("tab", { name: pattern }).click();
+}

@@ -2,6 +2,7 @@ import { temporal } from "zundo";
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { ASSET_BASE_URL } from "@/config/product";
+import { applyPalette } from "@/lib/signature/palettes";
 import { parseSignature, sampleSignature, type Signature } from "@/lib/signature/schema";
 
 /**
@@ -9,12 +10,16 @@ import { parseSignature, sampleSignature, type Signature } from "@/lib/signature
  * current design is also kept in localStorage, so a reload without a shared link opens where the user left off.
  */
 
+type ColorKey = "primary" | "text" | "muted" | "link" | "divider";
 type Section = "person" | "contact" | "company" | "social" | "cta" | "style" | "dark" | "utm";
 
 interface StudioState {
   signature: Signature;
   patch: <K extends Section>(section: K, values: Partial<Signature[K]>) => void;
   setTemplate: (template: Signature["template"]) => void;
+  /** One colour changed by hand: the palette becomes "custom". */
+  setColor: (section: "style" | "dark", key: ColorKey, value: string) => void;
+  setPalette: (id: string) => void;
   setDisclaimer: (text: string) => void;
   replace: (signature: Signature) => void;
   reset: () => void;
@@ -42,6 +47,20 @@ export const useStudio = create<StudioState>()(
               [section]: { ...state.signature[section], ...values },
             },
           })),
+        setColor: (section, key, value) =>
+          set((state) => ({
+            signature: {
+              ...state.signature,
+              style: { ...state.signature.style, palette: "custom" },
+              [section]: {
+                ...(section === "style"
+                  ? { ...state.signature.style, palette: "custom" }
+                  : state.signature.dark),
+                [key]: value,
+              },
+            },
+          })),
+        setPalette: (id) => set((state) => ({ signature: applyPalette(state.signature, id) })),
         setTemplate: (template) =>
           set((state) => ({ signature: { ...state.signature, template } })),
         setDisclaimer: (disclaimer) =>

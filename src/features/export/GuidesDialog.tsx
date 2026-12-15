@@ -1,17 +1,16 @@
-import { BookOpen } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { GUIDES } from "./guides";
 
-export function GuidesDialog() {
+export function GuidesDialog({
+  open,
+  onOpenChange,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
   return (
-    <Dialog>
-      <DialogTrigger asChild>
-        <Button size="sm" variant="ghost">
-          <BookOpen aria-hidden /> How to add it
-        </Button>
-      </DialogTrigger>
+    <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent title="Add the signature to your e-mail" description="Pick your e-mail app.">
         <Tabs defaultValue="gmail">
           <TabsList aria-label="E-mail app">

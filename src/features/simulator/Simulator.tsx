@@ -27,7 +27,7 @@ export function Simulator() {
 
   return (
     <section aria-labelledby="simulator-title" className="flex min-w-0 flex-col gap-3">
-      <h2 id="simulator-title" className="text-lg font-semibold tracking-tight">
+      <h2 id="simulator-title" className="sr-only">
         Live preview in e-mail apps
       </h2>
       <div className="flex flex-wrap items-center gap-2">
@@ -49,11 +49,13 @@ export function Simulator() {
           onValueChange={(v) => v && setDevice(v as Device)}
           aria-label="Screen"
         >
-          <ToggleItem value="desktop">
-            <Monitor aria-hidden /> Desktop
+          <ToggleItem value="desktop" title="Desktop">
+            <Monitor aria-hidden />
+            <span className="sr-only 2xl:not-sr-only">Desktop</span>
           </ToggleItem>
-          <ToggleItem value="mobile">
-            <Smartphone aria-hidden /> Mobile
+          <ToggleItem value="mobile" title="Mobile">
+            <Smartphone aria-hidden />
+            <span className="sr-only 2xl:not-sr-only">Mobile</span>
           </ToggleItem>
         </ToggleGroup>
         <ToggleGroup
@@ -62,17 +64,15 @@ export function Simulator() {
           onValueChange={(v) => v && setDark(v === "dark")}
           aria-label="Colour scheme"
         >
-          <ToggleItem value="light">
-            <Sun aria-hidden /> Light
+          <ToggleItem value="light" title="Light">
+            <Sun aria-hidden />
+            <span className="sr-only 2xl:not-sr-only">Light</span>
           </ToggleItem>
-          <ToggleItem value="dark">
-            <Moon aria-hidden /> Dark
+          <ToggleItem value="dark" title="Dark">
+            <Moon aria-hidden />
+            <span className="sr-only 2xl:not-sr-only">Dark</span>
           </ToggleItem>
         </ToggleGroup>
-        <label className="ml-auto inline-flex items-center gap-2 text-xs font-medium text-dim">
-          <Contrast aria-hidden className="size-3.5" /> Compare dark modes
-          <Switch checked={compareDark} onCheckedChange={setCompareDark} />
-        </label>
       </div>
       <p className="text-xs text-dim" data-testid="client-note">
         {profile.note}
@@ -88,7 +88,7 @@ export function Simulator() {
       >
         <div
           className={cn(
-            "flex items-center gap-2 border-b px-4 py-2.5",
+            "flex items-center gap-2 border-b px-4 py-1.5",
             dark ? "border-white/10 bg-[#2a2a2a]" : "border-black/10 bg-[#f3f4f6]",
           )}
         >
@@ -100,19 +100,26 @@ export function Simulator() {
           >
             {profile.label}
           </span>
+          <label
+            className={cn(
+              "ml-auto inline-flex items-center gap-2 text-xs font-medium",
+              dark ? "text-white/70" : "text-black/70",
+            )}
+          >
+            <Contrast aria-hidden className="size-3.5" /> Compare dark modes
+            <Switch checked={compareDark} onCheckedChange={setCompareDark} />
+          </label>
         </div>
         <dl
           className={cn(
-            "grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 border-b px-6 py-3 text-sm",
+            "grid grid-cols-[auto_1fr] gap-x-3 border-b px-6 py-2 text-xs leading-5",
             dark ? "border-white/10 text-white/90" : "border-black/10 text-[#202124]",
           )}
         >
           <dt className={dark ? "text-white/50" : "text-black/60"}>From</dt>
           <dd className="truncate">
-            {sender.name || "You"} &lt;{email || "you@example.com"}&gt;
+            {sender.name || "You"} &lt;{email || "you@example.com"}&gt; to {SAMPLE_MESSAGE.to}
           </dd>
-          <dt className={dark ? "text-white/50" : "text-black/60"}>To</dt>
-          <dd className="truncate">{SAMPLE_MESSAGE.to}</dd>
           <dt className={dark ? "text-white/50" : "text-black/60"}>Subject</dt>
           <dd className="truncate font-medium">{SAMPLE_MESSAGE.subject}</dd>
         </dl>

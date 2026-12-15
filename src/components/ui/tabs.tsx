@@ -6,10 +6,7 @@ export const Tabs = T.Root;
 
 export function TabsList({ className, ...props }: ComponentProps<typeof T.List>) {
   return (
-    <T.List
-      className={cn("flex gap-1 overflow-x-auto border-b border-line", className)}
-      {...props}
-    />
+    <T.List className={cn("flex flex-wrap gap-x-1 border-b border-line", className)} {...props} />
   );
 }
 
