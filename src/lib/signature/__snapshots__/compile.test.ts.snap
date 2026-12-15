@@ -1,0 +1,1227 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`compileSignature snapshots > big-logo: document 1`] = `
+"<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>
+      Signature: Maya Lindqvist
+    </title>
+    <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+    <style type="text/css">
+      @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+    </style>
+  </head>
+  <body style="margin:0;padding:0;">
+    <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="ltr" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td valign="middle" style="padding-right:24px;">
+                <a href="https://example.com/" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/samples/logo.png" width="140" height="36" alt="Northlight Labs" style="display:block;border:0;outline:none;text-decoration:none;width:140px;height:36px;"></a>
+              </td>
+              <td valign="middle" class="efg-divider" style="border-left:2px solid #d1d5db;padding-left:24px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;line-height:27px;color:#1f2937;text-align:left;font-weight:bold;">
+                            Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:left;">
+                            Head of Product Design | Design Studio
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/phone-brand.png" width="20" height="20" alt="Phone" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/smartphone-brand.png" width="20" height="20" alt="Mobile" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/mail-brand.png" width="20" height="20" alt="E-mail" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/globe-brand.png" width="20" height="20" alt="Website" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:0px;">
+                            <img src="https://cdn.example.com/public/icons/map-pin-brand.png" width="20" height="20" alt="Address" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:0px;">
+                            ul. Przykładowa 1, 00-001 Warszawa
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td style="padding-right:8px;">
+                            <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td style="padding-right:8px;">
+                            <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td>
+                            <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+                <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:15px;color:#6b7280;text-align:left;">
+                NIP 000-000-00-00 · KRS 0000000000
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:left;">
+                This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </body>
+</html>
+"
+`;
+
+exports[`compileSignature snapshots > classic: document 1`] = `
+"<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>
+      Signature: Maya Lindqvist
+    </title>
+    <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+    <style type="text/css">
+      @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+    </style>
+  </head>
+  <body style="margin:0;padding:0;">
+    <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="ltr" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td valign="top" width="96" style="padding-right:18px;">
+                <img src="https://cdn.example.com/public/samples/avatar.png" width="96" height="96" alt="Maya Lindqvist" style="display:block;border:0;outline:none;text-decoration:none;width:96px;height:96px;border-radius:50%;">
+              </td>
+              <td valign="top">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;line-height:27px;color:#1f2937;text-align:left;font-weight:bold;">
+                            Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:left;">
+                            Head of Product Design | Design Studio | Northlight Labs
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/phone-brand.png" width="20" height="20" alt="Phone" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/smartphone-brand.png" width="20" height="20" alt="Mobile" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/mail-brand.png" width="20" height="20" alt="E-mail" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                            <img src="https://cdn.example.com/public/icons/globe-brand.png" width="20" height="20" alt="Website" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                            <a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:0px;">
+                            <img src="https://cdn.example.com/public/icons/map-pin-brand.png" width="20" height="20" alt="Address" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                          </td>
+                          <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:0px;">
+                            ul. Przykładowa 1, 00-001 Warszawa
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td style="padding-right:8px;">
+                            <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td style="padding-right:8px;">
+                            <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td>
+                            <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://example.com/" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/samples/logo.png" width="140" height="36" alt="Northlight Labs" style="display:block;border:0;outline:none;text-decoration:none;width:140px;height:36px;"></a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+                <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:15px;color:#6b7280;text-align:left;">
+                NIP 000-000-00-00 · KRS 0000000000
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:left;">
+                This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </body>
+</html>
+"
+`;
+
+exports[`compileSignature snapshots > compact: document 1`] = `
+"<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>
+      Signature: Maya Lindqvist
+    </title>
+    <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+    <style type="text/css">
+      @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+    </style>
+  </head>
+  <body style="margin:0;padding:0;">
+    <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="ltr" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:21px;color:#1f2937;text-align:left;font-weight:bold;">
+                Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:left;">
+                Head of Product Design | Design Studio | Northlight Labs
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="6" style="height:6px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;">
+                <a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span>ul. Przykładowa 1, 00-001 Warszawa
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="6" style="height:6px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td style="padding-right:8px;">
+                <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+              </td>
+              <td style="padding-right:8px;">
+                <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+              </td>
+              <td>
+                <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="6" style="height:6px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+                <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="6" style="height:6px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:left;">
+                This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </body>
+</html>
+"
+`;
+
+exports[`compileSignature snapshots > corporate: document 1`] = `
+"<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>
+      Signature: Maya Lindqvist
+    </title>
+    <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+    <style type="text/css">
+      @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+    </style>
+  </head>
+  <body style="margin:0;padding:0;">
+    <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="ltr" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#5a3ee8" style="background-color:#5a3ee8;">
+            <tr>
+              <td align="left" valign="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#ffffff;text-align:left;font-weight:bold;padding:10px 16px;">
+                Northlight Labs
+              </td>
+              <td align="right" valign="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#ffffff;text-align:right;font-weight:bold;padding:10px 16px;">
+                <a href="https://example.com/" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:none;">example.com</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td valign="top" style="padding-right:24px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;line-height:27px;color:#1f2937;text-align:left;font-weight:bold;">
+                            Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:left;">
+                            Head of Product Design | Design Studio
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td style="padding-right:8px;">
+                            <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td style="padding-right:8px;">
+                            <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td>
+                            <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+              <td valign="top" class="efg-divider" style="border-left:2px solid #d1d5db;padding-left:24px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                      <img src="https://cdn.example.com/public/icons/phone-brand.png" width="20" height="20" alt="Phone" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                    </td>
+                    <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                      <a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                      <img src="https://cdn.example.com/public/icons/smartphone-brand.png" width="20" height="20" alt="Mobile" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                    </td>
+                    <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                      <a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                      <img src="https://cdn.example.com/public/icons/mail-brand.png" width="20" height="20" alt="E-mail" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                    </td>
+                    <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                      <a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                      <img src="https://cdn.example.com/public/icons/globe-brand.png" width="20" height="20" alt="Website" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                    </td>
+                    <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                      <a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:0px;">
+                      <img src="https://cdn.example.com/public/icons/map-pin-brand.png" width="20" height="20" alt="Address" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                    </td>
+                    <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:0px;">
+                      ul. Przykładowa 1, 00-001 Warszawa
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="https://example.com/" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/samples/logo.png" width="140" height="36" alt="Northlight Labs" style="display:block;border:0;outline:none;text-decoration:none;width:140px;height:36px;"></a>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+                <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:15px;color:#6b7280;text-align:left;">
+                NIP 000-000-00-00 · KRS 0000000000
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:left;">
+                This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </body>
+</html>
+"
+`;
+
+exports[`compileSignature snapshots > modern: document 1`] = `
+"<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>
+      Signature: Maya Lindqvist
+    </title>
+    <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+    <style type="text/css">
+      @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+    </style>
+  </head>
+  <body style="margin:0;padding:0;">
+    <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="ltr" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td width="4" bgcolor="#5a3ee8" style="width:4px;background-color:#5a3ee8;font-size:1px;line-height:1px;">
+                &nbsp;
+              </td>
+              <td valign="top" style="padding-left:16px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td valign="middle" width="96" style="padding-right:16px;">
+                            <img src="https://cdn.example.com/public/samples/avatar.png" width="96" height="96" alt="Maya Lindqvist" style="display:block;border:0;outline:none;text-decoration:none;width:96px;height:96px;border-radius:50%;">
+                          </td>
+                          <td valign="middle">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                              <tr>
+                                <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;line-height:27px;color:#1f2937;text-align:left;font-weight:bold;">
+                                  Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:left;">
+                                  Head of Product Design | Design Studio | Northlight Labs
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;">
+                            <img src="https://cdn.example.com/public/icons/phone-brand.png" width="16" height="16" alt="Phone" style="display:inline-block;border:0;outline:none;text-decoration:none;width:16px;height:16px;vertical-align:middle;">&nbsp;<a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><img src="https://cdn.example.com/public/icons/smartphone-brand.png" width="16" height="16" alt="Mobile" style="display:inline-block;border:0;outline:none;text-decoration:none;width:16px;height:16px;vertical-align:middle;">&nbsp;<a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><img src="https://cdn.example.com/public/icons/mail-brand.png" width="16" height="16" alt="E-mail" style="display:inline-block;border:0;outline:none;text-decoration:none;width:16px;height:16px;vertical-align:middle;">&nbsp;<a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><img src="https://cdn.example.com/public/icons/globe-brand.png" width="16" height="16" alt="Website" style="display:inline-block;border:0;outline:none;text-decoration:none;width:16px;height:16px;vertical-align:middle;">&nbsp;<a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a><span class="efg-muted" style="color:#d1d5db;">&nbsp;&nbsp;|&nbsp;&nbsp;</span><img src="https://cdn.example.com/public/icons/map-pin-brand.png" width="16" height="16" alt="Address" style="display:inline-block;border:0;outline:none;text-decoration:none;width:16px;height:16px;vertical-align:middle;">&nbsp;ul. Przykładowa 1, 00-001 Warszawa
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td style="padding-right:8px;">
+                            <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td style="padding-right:8px;">
+                            <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                          <td>
+                            <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                      &nbsp;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+                            <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="https://example.com/" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/samples/logo.png" width="140" height="36" alt="Northlight Labs" style="display:block;border:0;outline:none;text-decoration:none;width:140px;height:36px;"></a>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:15px;color:#6b7280;text-align:left;">
+                NIP 000-000-00-00 · KRS 0000000000
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:left;">
+                This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </body>
+</html>
+"
+`;
+
+exports[`compileSignature snapshots > plain text 1`] = `
+"Maya Lindqvist (she/her)
+Head of Product Design | Design Studio | Northlight Labs
+Phone: +48 22 100 20 30
+Mobile: +48 600 100 200
+E-mail: maya@example.com
+example.com
+ul. Przykładowa 1, 00-001 Warszawa
+LinkedIn: https://www.linkedin.com/company/example
+GitHub: https://github.com/example
+X: https://x.com/example
+Book a 20-minute call: https://calendly.com/example/20min
+NIP 000-000-00-00 · KRS 0000000000
+
+This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it."
+`;
+
+exports[`compileSignature snapshots > right-to-left classic 1`] = `
+"<style type="text/css">
+  @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+</style>
+<!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="rtl" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+  <tr>
+    <td>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td valign="top" width="96" style="padding-left:18px;">
+            <img src="https://cdn.example.com/public/samples/avatar.png" width="96" height="96" alt="Maya Lindqvist" style="display:block;border:0;outline:none;text-decoration:none;width:96px;height:96px;border-radius:50%;">
+          </td>
+          <td valign="top">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td>
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;line-height:27px;color:#1f2937;text-align:right;font-weight:bold;">
+                        Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:right;">
+                        Head of Product Design | Design Studio | Northlight Labs
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                  &nbsp;
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td width="20" valign="middle" style="width:20px;padding-left:8px;padding-bottom:4px;">
+                        <img src="https://cdn.example.com/public/icons/phone-brand.png" width="20" height="20" alt="Phone" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                      </td>
+                      <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:right;padding-bottom:4px;">
+                        <a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td width="20" valign="middle" style="width:20px;padding-left:8px;padding-bottom:4px;">
+                        <img src="https://cdn.example.com/public/icons/smartphone-brand.png" width="20" height="20" alt="Mobile" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                      </td>
+                      <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:right;padding-bottom:4px;">
+                        <a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td width="20" valign="middle" style="width:20px;padding-left:8px;padding-bottom:4px;">
+                        <img src="https://cdn.example.com/public/icons/mail-brand.png" width="20" height="20" alt="E-mail" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                      </td>
+                      <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:right;padding-bottom:4px;">
+                        <a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td width="20" valign="middle" style="width:20px;padding-left:8px;padding-bottom:4px;">
+                        <img src="https://cdn.example.com/public/icons/globe-brand.png" width="20" height="20" alt="Website" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                      </td>
+                      <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:right;padding-bottom:4px;">
+                        <a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td width="20" valign="middle" style="width:20px;padding-left:8px;padding-bottom:0px;">
+                        <img src="https://cdn.example.com/public/icons/map-pin-brand.png" width="20" height="20" alt="Address" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+                      </td>
+                      <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:right;padding-bottom:0px;">
+                        ul. Przykładowa 1, 00-001 Warszawa
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                  &nbsp;
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td style="padding-left:8px;">
+                        <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                      </td>
+                      <td style="padding-left:8px;">
+                        <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                      </td>
+                      <td>
+                        <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+                  &nbsp;
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://example.com/" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/samples/logo.png" width="140" height="36" alt="Northlight Labs" style="display:block;border:0;outline:none;text-decoration:none;width:140px;height:36px;"></a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+      &nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+            <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+      &nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:15px;color:#6b7280;text-align:right;">
+            NIP 000-000-00-00 · KRS 0000000000
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+      &nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+          <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:right;">
+            This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+"
+`;
+
+exports[`compileSignature snapshots > vertical: document 1`] = `
+"<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>
+      Signature: Maya Lindqvist
+    </title>
+    <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+    <style type="text/css">
+      @media (prefers-color-scheme: dark){.efg-text{color:#f3f4f6 !important;}.efg-muted{color:#9ca3af !important;}.efg-link{color:#5eead4 !important;}.efg-primary{color:#a78bfa !important;}.efg-divider{border-color:#374151 !important;}}[data-ogsc] .efg-text{color:#f3f4f6 !important;}[data-ogsc] .efg-muted{color:#9ca3af !important;}[data-ogsc] .efg-link{color:#5eead4 !important;}[data-ogsc] .efg-primary{color:#a78bfa !important;}[data-ogsc] .efg-divider{border-color:#374151 !important;}
+    </style>
+  </head>
+  <body style="margin:0;padding:0;">
+    <!--[if mso]><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520"><tr><td><![endif]-->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="520" dir="ltr" class="efg-root" style="width:100%;max-width:520px;border-collapse:collapse;font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#1f2937;">
+      <tr>
+        <td>
+          <img src="https://cdn.example.com/public/samples/avatar.png" width="96" height="96" alt="Maya Lindqvist" style="display:block;border:0;outline:none;text-decoration:none;width:96px;height:96px;border-radius:50%;">
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;line-height:27px;color:#1f2937;text-align:left;font-weight:bold;">
+                Maya Lindqvist <span class="efg-muted" style="color:#6b7280;font-weight:normal;font-size:12px;">(she/her)</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="efg-primary" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:20px;color:#5a3ee8;text-align:left;">
+                Head of Product Design | Design Studio | Northlight Labs
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td height="1" class="efg-divider" style="border-top:1px solid #d1d5db;font-size:1px;line-height:1px;height:1px;">
+                &nbsp;
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                <img src="https://cdn.example.com/public/icons/phone-brand.png" width="20" height="20" alt="Phone" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+              </td>
+              <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                <a href="tel:+48221002030" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 22 100 20 30</a>
+              </td>
+            </tr>
+            <tr>
+              <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                <img src="https://cdn.example.com/public/icons/smartphone-brand.png" width="20" height="20" alt="Mobile" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+              </td>
+              <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                <a href="tel:+48600100200" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">+48 600 100 200</a>
+              </td>
+            </tr>
+            <tr>
+              <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                <img src="https://cdn.example.com/public/icons/mail-brand.png" width="20" height="20" alt="E-mail" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+              </td>
+              <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                <a href="mailto:maya@example.com" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">maya@example.com</a>
+              </td>
+            </tr>
+            <tr>
+              <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:4px;">
+                <img src="https://cdn.example.com/public/icons/globe-brand.png" width="20" height="20" alt="Website" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+              </td>
+              <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:4px;">
+                <a href="https://example.com/" target="_blank" rel="noopener" class="efg-link" style="color:#0f766e;text-decoration:none;">example.com</a>
+              </td>
+            </tr>
+            <tr>
+              <td width="20" valign="middle" style="width:20px;padding-right:8px;padding-bottom:0px;">
+                <img src="https://cdn.example.com/public/icons/map-pin-brand.png" width="20" height="20" alt="Address" style="display:block;border:0;outline:none;text-decoration:none;width:20px;height:20px;">
+              </td>
+              <td valign="middle" class="efg-text" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;line-height:18px;color:#1f2937;text-align:left;padding-bottom:0px;">
+                ul. Przykładowa 1, 00-001 Warszawa
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td style="padding-right:8px;">
+                <a href="https://www.linkedin.com/company/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/linkedin-brand.png" width="22" height="22" alt="LinkedIn" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+              </td>
+              <td style="padding-right:8px;">
+                <a href="https://github.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/github-brand.png" width="22" height="22" alt="GitHub" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+              </td>
+              <td>
+                <a href="https://x.com/example" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/icons/x-brand.png" width="22" height="22" alt="X" style="display:block;border:0;outline:none;text-decoration:none;width:22px;height:22px;"></a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="https://example.com/" target="_blank" rel="noopener" style="text-decoration:none;"><img src="https://cdn.example.com/public/samples/logo.png" width="140" height="36" alt="Northlight Labs" style="display:block;border:0;outline:none;text-decoration:none;width:140px;height:36px;"></a>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td bgcolor="#5a3ee8" align="center" style="background-color:#5a3ee8;border-radius:6px;padding:8px 16px;">
+                <a href="https://calendly.com/example/20min" target="_blank" rel="noopener" style="color:#ffffff;font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:bold;line-height:18px;text-decoration:none;display:inline-block;">Book a 20-minute call</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:15px;color:#6b7280;text-align:left;">
+                NIP 000-000-00-00 · KRS 0000000000
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td height="12" style="height:12px;font-size:1px;line-height:1px;">
+          &nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+              <td class="efg-muted" style="font-family:Arial, Helvetica, sans-serif;font-size:10px;line-height:14px;color:#6b7280;text-align:left;">
+                This message may contain confidential information. If you are not the intended recipient, please tell the sender and delete it.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+  </body>
+</html>
+"
+`;

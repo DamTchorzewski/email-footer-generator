@@ -1,152 +1,101 @@
-# Email Footer Generator
+<h1 align="center"><img src="docs/images/logo.svg" alt="" width="40" height="40" align="absmiddle"> Footmark</h1>
 
-A professional email signature generator built by **Damian Tchorzewski**. Create customized, email-client-compatible HTML signatures with your photo, contact details, and company branding.
+<p align="center"><b>An e-mail signature studio that runs in your browser.</b><br>
+Table HTML that holds together in Gmail, Outlook and Apple Mail, a live client simulator with dark modes, a compatibility check and signatures for a whole team from one CSV. No account, no watermark, no upload.</p>
+
+<p align="center">
+  <a href="https://github.com/DamTchorzewski/email-footer-generator/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/DamTchorzewski/email-footer-generator/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="https://github.com/DamTchorzewski/email-footer-generator/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/DamTchorzewski/email-footer-generator?style=flat&color=7c5cff&include_prereleases"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-7c5cff?style=flat"></a>
+  <a href="https://react.dev"><img alt="React 19" src="https://img.shields.io/badge/React-19-7c5cff?style=flat"></a>
+  <a href="https://www.typescriptlang.org"><img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-7c5cff?style=flat"></a>
+  <img alt="PWA offline" src="https://img.shields.io/badge/PWA-offline-7c5cff?style=flat">
+</p>
+
+<p align="center">
+  <img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, two colour palettes are tried, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="860">
+</p>
+
+> **Status:** `1.0.0` is prepared and the repository stays private until the launch
+> ([docs/status.md](docs/status.md)). The live demo link arrives with the launch.
 
 ## Features
 
-- **Three Signature Variants**:
-  - With Photo: Full signature with a 110x110px professional photo
-  - No Photo: Complete signature without photo
-  - Text Only: Minimal text-based signature
+- **Colour palettes**: seven ready palettes checked for WCAG AA contrast in light and in every dark mode, or your own
+  colours; a team CSV can give each person a palette.
+- **Six layouts** built from nested `role="presentation"` tables with inline styles: classic, vertical, compact,
+  corporate with a banner, big logo, modern with an accent bar.
+- **Everything a signature needs**: name, title, department, pronouns, photo, phones, e-mail, website, address,
+  company logo and numbers (NIP, KRS, VAT), seven social profiles, a call-to-action button, small print.
+- **Live client simulator**: Gmail, Outlook New, Outlook Classic (Word engine) and Apple Mail, desktop and mobile,
+  light and dark.
+- **Dark-mode simulator**: Apple Mail (honours the signature's own colours), Outlook (partial inversion) and the Gmail
+  app (full inversion) side by side.
+- **Compatibility check**: size against Gmail's 102 KB clipping limit, Outlook Word-engine rules (rounded corners,
+  background images, flex, SVG, WebP, missing image sizes), pasted image data, width over 600 px, missing `alt`,
+  unsafe links; each rule names the clients it protects.
+- **Team export**: fill in the CSV template, load it, download a ZIP with one HTML file per person, a gallery and
+  `links.csv` with each person's preview link. The file is read in your browser.
+- **UTM builder**: tracking labels for the website, the button and (optionally) social links, with presets.
+- **Export and sharing**: one-click copy for signature editors (HTML and plain text), raw or smallest HTML, a `.html`
+  file, a share link that holds the whole design, saved designs in this browser, JSON import and export.
+- **Images**: a link check with the real size and a retina hint, and a cropper that saves a 2x PNG to host yourself.
+- **Paste guides** for Gmail, Outlook New, Outlook Classic, Apple Mail and Thunderbird; undo and redo; WCAG 2.2 AA.
 
-- **Customization Options**:
-  - Multiple language support (PL, EN, DE)
-  - Personal details (Name, Position, Phone, Email)
-  - Photo upload with built-in cropper (zoom & fit controls)
-  - Text color selection (Black with red accents or All Blue)
-  - Dark/Light theme toggle
+![The studio: section nav, layouts, and the compatibility check with the Gmail preview pinned on the right](docs/images/screenshot-studio.png)
 
-- **Email Client Compatible**:
-  - Embedded base64 images for maximum compatibility
-  - Inline CSS styling
-  - Works with Outlook, Gmail, and other major email clients
+![Colour palettes: Ocean blue picked, the signature in Outlook Classic](docs/images/screenshot-palettes.png)
 
-- **User-Friendly Interface**:
-  - Real-time signature preview
-  - One-click HTML copy to clipboard
-  - Installation instructions for Outlook and Gmail
-  - Fully responsive design (desktop, tablet, mobile)
+| Team CSV and Outlook Classic                                                                      | Dark mode in three kinds of clients                                                          |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| ![Five people loaded from a CSV, the preview in Outlook Classic](docs/images/screenshot-team.png) | ![Apple Mail, Outlook and the Gmail app in dark mode](docs/images/screenshot-dark-modes.png) |
 
-## Tech Stack
+All names, addresses and numbers in the pictures are invented.
 
-- **React 19** - Modern UI library with hooks
-- **TypeScript 5** - Type-safe development
-- **Vite 7** - Fast build tool and dev server
-- **CSS Variables** - Dynamic theming system
-- **Canvas API** - Image cropping and base64 conversion
+### Compared with other signature generators
 
-## Getting Started
+|                           | Footmark             | Typical free generator  | Paid services (per user) |
+| ------------------------- | -------------------- | ----------------------- | ------------------------ |
+| Account                   | none                 | usually required        | required                 |
+| "Made with" badge         | none                 | often                   | none                     |
+| Your data                 | stays in the browser | stored on their servers | stored on their servers  |
+| Outlook Word-engine check | yes                  | rarely                  | sometimes                |
+| Dark-mode preview         | three kinds          | rarely                  | sometimes                |
+| Team from a CSV           | yes, free            | no                      | yes, paid                |
+| Source code               | open, MIT            | closed                  | closed                   |
 
-### Prerequisites
+## Quick start
 
-- Node.js (v18 or higher)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/YourUsername/email-footer-generator.git
-cd email-footer-generator
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Start the development server:
-```bash
-npm run dev
-```
-
-4. Open your browser at `http://localhost:5173`
-
-## Building for Production
+Requirements: Node.js 22.12+ and pnpm 11.
 
 ```bash
-npm run build
+pnpm install
+pnpm dev          # http://localhost:5189
+pnpm check        # format, lint, types, unit tests
+pnpm test:e2e     # Playwright + axe, desktop and mobile, against the production build
 ```
 
-The production-ready files will be in the `dist` folder.
+Optional settings are listed in [.env.example](.env.example) (names only); the app needs none to run.
 
-## Deploying to GitHub Pages
+## How it works
 
-This project includes automated GitHub Actions deployment to GitHub Pages.
+The compiler ([src/lib/signature/compile.ts](src/lib/signature/compile.ts)) is a pure function from a design to
+e-mail-safe HTML: escaped values, only `https`, `http`, `mailto` and `tel` links, `width` and `height` on every image,
+MSO conditional comments for Outlook Classic and `prefers-color-scheme` rules for dark mode. The linter and the client
+transforms ([src/lib/lint](src/lib/lint), [src/lib/simulate](src/lib/simulate)) are pure too and unit-tested with
+snapshots per layout and per client. Icons are PNG files from this repository served by jsDelivr. The plan and the
+architecture are in [docs/plan.md](docs/plan.md).
 
-### Setup Instructions
+## Privacy
 
-1. **Update Configuration**:
-   - Open `vite.config.ts`
-   - Set `base` to your repository name: `base: '/email-footer-generator/'`
+Footmark has no server. Designs are kept in your browser's local storage, team lists only in memory, photos are cropped
+on a canvas; a share link keeps the design in the part of the address after `#`, which browsers never send.
 
-2. **Enable GitHub Pages**:
-   - Go to your repository on GitHub
-   - Navigate to **Settings** → **Pages**
-   - Under **Source**, select **GitHub Actions**
+## Contributing
 
-3. **Deploy**:
-   - Push your code to the `main` branch
-   - The GitHub Actions workflow will automatically build and deploy
-   - Your app will be available at: `https://yourusername.github.io/email-footer-generator/`
-
-### Manual Deployment
-
-If you prefer manual deployment:
-
-```bash
-npm run build
-npm run preview  # Test the build locally
-```
-
-Then upload the contents of the `dist` folder to your hosting service.
-
-## Usage Guide
-
-1. **Select Language**: Choose between Polish, English, or German
-2. **Fill in Details**: Enter your name, position, phone, and email
-3. **Upload Photo** (optional): Click to upload and crop your photo
-4. **Choose Text Color**: Select between black or blue text style
-5. **Select Variant**: Choose your preferred signature layout
-6. **Copy HTML**: Click "Skopiuj podpis" to copy the HTML code
-7. **Install**: Click "Jak wgrać podpis" for step-by-step installation instructions
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── CopyHTMLButton.tsx    # Clipboard copy with installation modal
-│   ├── Form.tsx               # Signature data input form
-│   ├── ImageCropper.tsx       # Photo upload and cropping tool
-│   ├── Preview.tsx            # Real-time signature preview
-│   └── VariantSelector.tsx    # Signature variant selector
-├── templates/
-│   ├── withPhoto.ts           # Full signature with photo
-│   ├── noPhoto.ts             # Signature without photo
-│   └── textOnly.ts            # Minimal text signature
-├── utils/
-│   ├── generateHTML.ts        # Template selection logic
-│   └── imageToBase64.ts       # Image conversion utility
-├── App.tsx                     # Main application component
-└── types.ts                    # TypeScript interfaces
-
-```
-
-## Browser Support
-
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md), the [code of conduct](.github/CODE_OF_CONDUCT.md) and the
+[security policy](.github/SECURITY.md).
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Author
-
-**Damian Tchorzewski** - Professional business solutions
-
----
-
-© 2026 Damian Tchorzewski. All rights reserved.
+[MIT](LICENSE) © DamReboot IT Damian Chabracki

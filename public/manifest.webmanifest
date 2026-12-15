@@ -1,0 +1,10 @@
+{
+  "name": "Footmark: e-mail signature studio",
+  "short_name": "Footmark",
+  "description": "Open-source e-mail signature studio that runs in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1e",
+  "theme_color": "#0a0f1e",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
