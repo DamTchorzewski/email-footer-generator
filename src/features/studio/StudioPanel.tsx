@@ -1,10 +1,17 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useTeam } from "@/state/team";
-import { TeamTab } from "../team/TeamTab";
-import { ContentTab } from "./ContentTab";
-import { StyleTab } from "./StyleTab";
+import { lazy, Suspense, type ReactNode } from "react";
 import { TemplatesTab } from "./TemplatesTab";
-import { UtmTab } from "./UtmTab";
+
+// the first tab is in the entry chunk; the others load when opened (Radix mounts only the active tab)
+const ContentTab = lazy(() => import("./ContentTab").then((m) => ({ default: m.ContentTab })));
+const StyleTab = lazy(() => import("./StyleTab").then((m) => ({ default: m.StyleTab })));
+const TeamTab = lazy(() => import("../team/TeamTab").then((m) => ({ default: m.TeamTab })));
+const UtmTab = lazy(() => import("./UtmTab").then((m) => ({ default: m.UtmTab })));
+
+const Loading = ({ children }: { children: ReactNode }) => (
+  <Suspense fallback={<p className="text-sm text-dim">Loading…</p>}>{children}</Suspense>
+);
 
 /** The studio: every control of the design, in five tabs. */
 export function StudioPanel() {
@@ -26,16 +33,24 @@ export function StudioPanel() {
           <TemplatesTab />
         </TabsContent>
         <TabsContent value="content">
-          <ContentTab />
+          <Loading>
+            <ContentTab />
+          </Loading>
         </TabsContent>
         <TabsContent value="style">
-          <StyleTab />
+          <Loading>
+            <StyleTab />
+          </Loading>
         </TabsContent>
         <TabsContent value="team">
-          <TeamTab />
+          <Loading>
+            <TeamTab />
+          </Loading>
         </TabsContent>
         <TabsContent value="utm">
-          <UtmTab />
+          <Loading>
+            <UtmTab />
+          </Loading>
         </TabsContent>
       </Tabs>
     </section>
