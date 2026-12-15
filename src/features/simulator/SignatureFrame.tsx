@@ -24,13 +24,15 @@ export function SignatureFrame({
     let observer: ResizeObserver | undefined;
     const measure = () => {
       const doc = frame.contentDocument;
-      if (!doc?.documentElement) return;
-      setHeight(Math.max(minHeight, doc.documentElement.scrollHeight));
+      if (!doc?.body) return;
+      // the body's own height, not the document's: the document is never shorter than the frame, so it could
+      // only grow
+      const fit = () =>
+        setHeight(Math.max(minHeight, Math.ceil(doc.body.getBoundingClientRect().height)));
+      fit();
       observer?.disconnect();
-      observer = new ResizeObserver(() => {
-        setHeight(Math.max(minHeight, doc.documentElement.scrollHeight));
-      });
-      observer.observe(doc.documentElement);
+      observer = new ResizeObserver(fit);
+      observer.observe(doc.body);
     };
     frame.addEventListener("load", measure);
     return () => {

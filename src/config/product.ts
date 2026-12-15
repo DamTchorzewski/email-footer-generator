@@ -1,9 +1,9 @@
 /**
- * The product's name and addresses, in one place: a final name is a one-line change here (docs/decisions.md).
- * "Email Footer Generator" is a working name; the suggested "SigCraft" is taken by a paid signature generator.
+ * The product's name and addresses, in one place. The app is called Footmark; the repository keeps its name,
+ * email-footer-generator.
  */
-export const PRODUCT_NAME = "Email Footer Generator";
-export const PRODUCT_TAGLINE = "Signature studio for real e-mail clients";
+export const PRODUCT_NAME = "Footmark";
+export const PRODUCT_TAGLINE = "E-mail signatures that survive every inbox";
 export const REPO_URL = "https://github.com/DamTchorzewski/email-footer-generator";
 export const COMPANY_NAME = "DamReboot";
 export const COMPANY_URL = "https://damreboot.pl";
