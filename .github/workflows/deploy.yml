@@ -8,16 +8,16 @@
 # The upload is `pnpm deploy:firebase --skip-build` (scripts/deploy-firebase.mjs), the same command as by hand:
 # it deploys the build of the Build job and then runs the health check.
 #
-# Environment "production" (Settings → Environments, Deployment branches: main only), used by the deploy job:
-#   secret     FIREBASE_SERVICE_ACCOUNT  JSON key of a service account with the "Firebase Hosting Admin" role
-#                                        (Google Cloud → IAM → Service accounts → Keys)
-#   variable   FIREBASE_PROJECT          Firebase project ID (console → Project settings)
+# Login is keyless (Workload Identity Federation): GitHub's OIDC token is exchanged for a short-lived token of
+# the deploy service account, so no JSON key exists anywhere. One-time setup: docs/repository.md.
+# Environment "production" (Settings → Environments, Deployment branches: main only), used by the deploy job,
+# variables only, no secrets:
+#   variable   FIREBASE_PROJECT                Firebase project ID (damreboot-footmark)
+#   variable   GCP_SERVICE_ACCOUNT             deploy service account e-mail (github-deploy@<project>.iam...)
+#   variable   GCP_WORKLOAD_IDENTITY_PROVIDER  projects/<number>/locations/global/workloadIdentityPools/github/
+#                                              providers/github-provider
 # Repository level (Settings → Secrets and variables → Actions):
 #   variable   APP_URL                  default https://email-footer-generator.damreboot.pl
-#   variable   VITE_FIREBASE_API_KEY     public web config of the optional sync; empty = sync off in the build
-#   variable   VITE_FIREBASE_APP_ID      public web config of the optional sync
-#   variable   VITE_FIREBASE_PROJECT_ID  mirror of FIREBASE_PROJECT for the browser (Vite reads VITE_ names only)
-#   variable   VITE_FIREBASE_AUTH_DOMAIN optional; empty = the app's own address (Firebase Hosting serves /__/auth)
 # A value must live in one place only: one set in the environment would shadow the repository one.
 # Standard: reops/standards/workflows.md and firebase-hosting.md (global, outside this repo)
 
@@ -68,11 +68,6 @@ jobs:
 
       # postbuild.mjs enforces the size budget and writes the run summary.
       - name: Build
-        env:
-          VITE_FIREBASE_API_KEY: ${{ vars.VITE_FIREBASE_API_KEY }}
-          VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID }}
-          VITE_FIREBASE_PROJECT_ID: ${{ vars.VITE_FIREBASE_PROJECT_ID }}
-          VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.VITE_FIREBASE_AUTH_DOMAIN }}
         run: pnpm build
 
       - name: Upload build
@@ -88,6 +83,9 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write # the OIDC token for the keyless Google login
     environment:
       name: production
       url: ${{ vars.APP_URL || 'https://email-footer-generator.damreboot.pl' }}
@@ -107,9 +105,16 @@ jobs:
           name: dist-${{ github.run_id }}
           path: dist
 
+      - id: auth
+        name: Log in to Google Cloud (keyless)
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+
+      # firebase-tools reads GOOGLE_APPLICATION_CREDENTIALS, which the auth step has set.
       - name: Upload to Firebase Hosting and check the live site
         env:
-          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           FIREBASE_PROJECT: ${{ vars.FIREBASE_PROJECT }}
           APP_URL: ${{ vars.APP_URL || 'https://email-footer-generator.damreboot.pl' }}
         run: pnpm deploy:firebase --skip-build
