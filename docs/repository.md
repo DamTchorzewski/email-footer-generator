@@ -5,15 +5,20 @@ What is set by hand on GitHub for `DamTchorzewski/email-footer-generator`, as an
 
 ## About
 
-- **Description:** `Open-source e-mail signature studio: bulletproof table HTML for Gmail, Outlook and Apple Mail, a
-live client simulator with dark mode, a compatibility linter and team bulk export, all in your browser.`
-- **Website:** `https://email-footer-generator.damreboot.pl` (after the Firebase deploy)
-- **Topics:** `email-signature`, `email-signature-generator`, `html-email`, `outlook`, `gmail`, `dark-mode`, `react`,
-  `typescript`, `vite`, `tailwindcss`, `zustand`, `csv`, `utm`, `open-source`
+- **Description:** `Footmark: open-source e-mail signature studio: table HTML for Gmail, Outlook and Apple Mail, a
+live client and dark-mode simulator, a compatibility linter, a UTM builder and team CSV-to-ZIP export, in your
+browser.` (set on 2026-12-15)
+- **Topics (15):** `email-signature`, `email-signature-generator`, `html-email`, `outlook`, `gmail`, `apple-mail`,
+  `dark-mode`, `utm`, `csv`, `react`, `typescript`, `vite`, `tailwindcss`, `zustand`, `open-source` (set on
+  2026-12-15)
+- **Website:** not set yet; `https://email-footer-generator.damreboot.pl` after the Firebase deploy.
 
 ```bash
-gh repo edit DamTchorzewski/email-footer-generator --homepage https://email-footer-generator.damreboot.pl \
-  --add-topic email-signature,email-signature-generator,html-email,outlook,gmail,dark-mode,react,typescript,vite,tailwindcss,zustand,csv,utm,open-source
+gh repo edit DamTchorzewski/email-footer-generator \
+  --description "Footmark: open-source e-mail signature studio: table HTML for Gmail, Outlook and Apple Mail, a live client and dark-mode simulator, a compatibility linter, a UTM builder and team CSV-to-ZIP export, in your browser." \
+  --add-topic email-signature,email-signature-generator,html-email,outlook,gmail,apple-mail,dark-mode,utm,csv,react,typescript,vite,tailwindcss,zustand,open-source
+# after the Firebase deploy:
+gh repo edit DamTchorzewski/email-footer-generator --homepage https://email-footer-generator.damreboot.pl
 ```
 
 ## Before going public (v1.0.0)
