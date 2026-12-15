@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="docs/images/logo.svg" alt="" width="56" height="56">
-</p>
-
-<h1 align="center">Footmark</h1>
+<h1 align="center"><img src="docs/images/logo.svg" alt="" width="40" height="40" align="absmiddle"> Footmark</h1>
 
 <p align="center"><b>An e-mail signature studio that runs in your browser.</b><br>
 Table HTML that holds together in Gmail, Outlook and Apple Mail, a live client simulator with dark modes, a compatibility check and signatures for a whole team from one CSV. No account, no watermark, no upload.</p>
