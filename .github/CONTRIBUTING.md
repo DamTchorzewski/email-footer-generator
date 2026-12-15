@@ -1,6 +1,6 @@
-# Contributing to Email Footer Generator
+# Contributing to Footmark
 
-Thanks for helping. Email Footer Generator is a React 19 + TypeScript app that runs fully in the browser; this page is the short
+Thanks for helping. Footmark is a React 19 + TypeScript app that runs fully in the browser; this page is the short
 version, the details are linked.
 
 ## Set up
@@ -26,7 +26,7 @@ The first e2e run needs a browser: `pnpm exec playwright install chromium`.
 ## Branches, commits and pull requests
 
 - Branch from `develop` as `<type>/<topic>` (`feat/contact-notes`, `fix/vcard-photo`); pull requests target `develop`.
-- Commits follow [Conventional Commits](https://www.conventionalcommits.org) (`feat(contacts): add a nickname field`);
+- Commits follow [Conventional Commits](https://www.conventionalcommits.org) (`feat(studio): add a pronouns field`);
   the `commit-msg` hook checks them.
 - Fill in the pull request template: what changed, why, what you checked.
 - A bug fix comes with the test that would have caught it.
