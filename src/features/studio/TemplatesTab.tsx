@@ -4,7 +4,9 @@ import { useStudio } from "@/state/store";
 import { useCompiled } from "../useCompiled";
 import { TEMPLATES } from "./templates";
 
-const THUMB_SCALE = 0.42;
+const THUMB_SCALE = 0.32;
+/** The widest signature (MAX_WIDTH): a narrow card crops the layout instead of squeezing its images. */
+const THUMB_WIDTH = 600;
 
 /**
  * A small live picture of a layout with the current details. The compiler escapes every value, so its HTML is safe
@@ -19,11 +21,12 @@ function Thumbnail({ template }: { template: (typeof TEMPLATES)[number]["id"] })
     <div
       aria-hidden
       inert
-      className="pointer-events-none h-28 overflow-hidden rounded-lg bg-white p-3"
+      // Tailwind's preflight would squeeze the images (max-width: 100%); mail clients do not
+      className="pointer-events-none h-28 overflow-hidden rounded-lg bg-white p-3 [&_img]:max-w-none"
     >
       <div
         style={{
-          width: `${100 / THUMB_SCALE}%`,
+          width: THUMB_WIDTH,
           transform: `scale(${THUMB_SCALE})`,
           transformOrigin: "0 0",
         }}

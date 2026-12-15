@@ -1,5 +1,8 @@
 import { z } from "zod";
 
+// Zod would probe `new Function` for its JIT, which the app's CSP (no unsafe-eval) reports as a violation.
+z.config({ jitless: true });
+
 /**
  * The whole design of one signature: what the studio edits, what the URL hash and the JSON export carry, what the
  * compiler turns into HTML. Every field has a default, so an old or partial config (a shared link, an imported
