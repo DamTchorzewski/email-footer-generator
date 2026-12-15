@@ -1,23 +1,12 @@
-import { expect, type Page } from "@playwright/test";
-
-/** Every page template of the app. */
-export const ROUTES = [
-  "/contacts",
-  "/contacts/new",
-  "/groups",
-  "/trash",
-  "/exchange",
-  "/duplicates",
-  "/birthdays",
-  "/settings",
-  "/does-not-exist",
-] as const;
+import { expect, type FrameLocator, type Page } from "@playwright/test";
 
 /** Fails the test on any console error or uncaught exception (CSP violations included). */
 export function trackErrors(page: Page): { check: () => void } {
   const errors: string[] = [];
   page.on("console", (message) => {
-    if (message.type() === "error") errors.push(message.text());
+    // the init script of openStudio also runs in the sandboxed preview frame, which blocks it: not an app error
+    if (message.type() === "error" && !message.text().includes("about:srcdoc"))
+      errors.push(message.text());
   });
   page.on("pageerror", (error) => errors.push(error.message));
   return {
@@ -27,13 +16,18 @@ export function trackErrors(page: Page): { check: () => void } {
   };
 }
 
-/** Fails the test when the page asks any host other than its own (signed out, nothing leaves the browser). */
+/** Fails the test when the page asks any host other than its own: nothing leaves the browser. */
 export function blockExternalRequests(page: Page, baseURL: string): { check: () => void } {
   const external: string[] = [];
   const origin = new URL(baseURL).origin;
   void page.route("**/*", (route) => {
     const url = route.request().url();
-    if (url.startsWith(origin) || url.startsWith("data:") || url.startsWith("blob:")) {
+    if (
+      url.startsWith(origin) ||
+      url.startsWith("data:") ||
+      url.startsWith("blob:") ||
+      url.startsWith("about:")
+    ) {
       return route.continue();
     }
     external.push(url);
@@ -44,4 +38,21 @@ export function blockExternalRequests(page: Page, baseURL: string): { check: () 
       expect(external, "requests to other hosts").toEqual([]);
     },
   };
+}
+
+/** The preview frame of the client simulator. */
+export function preview(page: Page): FrameLocator {
+  return page.frameLocator('iframe[title^="Signature preview"]');
+}
+
+/** Opens the studio with a clean localStorage. */
+export async function openStudio(page: Page, path = "/"): Promise<void> {
+  await page.addInitScript(() => {
+    if (!sessionStorage.getItem("e2e-started")) {
+      localStorage.clear();
+      sessionStorage.setItem("e2e-started", "1");
+    }
+  });
+  await page.goto(path);
+  await expect(page.locator("h1")).toBeVisible();
 }

@@ -5,12 +5,11 @@ import { appendFileSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
 
-/** The whole build: the app, the fonts, the icons and the service worker. */
+/** The whole build: the app, the fonts, the icons and the sample images. */
 const BUDGET_BYTES = 3 * 1000 * 1000;
 /**
- * The JavaScript the first screen needs (entry chunk), gzipped as Firebase serves it. React, the router, Dexie,
- * Redux Toolkit, i18next and Zod are about 190 kB, the phone metadata of the list about 35 kB; every page but the
- * list is a lazy chunk.
+ * The JavaScript the first screen needs (entry chunk), gzipped as Firebase serves it. React, Radix, Zod and zundo
+ * are most of it; the team export (PapaParse, JSZip) and the image cropper are lazy chunks.
  */
 const ENTRY_BUDGET_BYTES = 260 * 1000;
 
