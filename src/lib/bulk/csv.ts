@@ -1,10 +1,12 @@
 import Papa from "papaparse";
 import { mailtoHref, safeUrl } from "../signature/url";
+import { applyPalette, PALETTES } from "../signature/palettes";
 import { SOCIAL_IDS, type Signature } from "../signature/schema";
 
 /**
  * The team CSV: one row per person. Each filled cell replaces the matching field of the current design; empty
- * cells keep the design's value, so the company, the colours and the CTA stay the same for everyone.
+ * cells keep the design's value, so the company, the colours and the CTA stay the same for everyone. An optional
+ * `palette` cell gives that person one of the ready palettes (a team per department, for example).
  */
 
 const PERSON = {
@@ -26,7 +28,14 @@ export const TEAM_COLUMNS = [
   ...Object.keys(PERSON),
   ...Object.keys(CONTACT),
   ...SOCIAL_IDS,
+  "palette",
 ] as readonly string[];
+
+/** A palette cell may hold the id (`ocean`) or the name (`Ocean blue`), in any case. */
+export function paletteFromCell(value: string): string | undefined {
+  const v = value.trim().toLowerCase();
+  return PALETTES.find((p) => p.id === v || p.label.toLowerCase() === v)?.id;
+}
 
 /** The most rows one file may hold: a bigger team can split its list. */
 export const MAX_ROWS = 500;
@@ -82,6 +91,7 @@ export function teamCsvTemplate(): string {
       email: "maya@example.com",
       phone: "+48 22 100 20 30",
       linkedin: "https://www.linkedin.com/in/example-maya",
+      palette: "",
     },
     {
       name: "Tomasz Wrona",
@@ -89,6 +99,7 @@ export function teamCsvTemplate(): string {
       department: "Sales",
       email: "tomasz@example.com",
       mobile: "+48 600 300 400",
+      palette: "ocean",
     },
   ];
   return Papa.unparse({
@@ -138,6 +149,13 @@ export function parseTeamCsv(text: string): TeamCsv {
         return;
       }
     }
+    if (values.palette && !paletteFromCell(values.palette)) {
+      problems.push({
+        line,
+        message: `Unknown palette "${values.palette}". Use one of: ${PALETTES.map((x) => x.id).join(", ")}.`,
+      });
+      return;
+    }
     if (rows.length >= MAX_ROWS) {
       problems.push({ line, message: `Over ${MAX_ROWS} people: split the file.` });
       return;
@@ -167,7 +185,8 @@ export function applyRow(design: Signature, row: TeamRow): Signature {
   for (const id of SOCIAL_IDS) {
     if (v[id]) social[id] = v[id];
   }
-  return { ...design, person, contact, social };
+  const withPalette = v.palette ? applyPalette(design, paletteFromCell(v.palette) ?? "") : design;
+  return { ...withPalette, person, contact, social };
 }
 
 /** `Maya Lindqvist` → `maya-lindqvist`; a number is added when two people share a name. */

@@ -79,7 +79,7 @@ describe("team ZIP", () => {
     expect(files[1]?.content).toContain("Tomasz Wrona");
     expect(files[2]?.content).toContain("Team signatures (2)");
     const links = files[3]?.content.trim().split("\r\n") ?? [];
-    expect(links[0]).toBe("name,email,file,preview_link");
+    expect(links[0]).toBe("name,email,palette,file,preview_link");
     const link = links[2]?.split(",").at(-1) ?? "";
     expect(signatureFromHash(new URL(link).hash)?.person.name).toBe("Tomasz Wrona");
   });
