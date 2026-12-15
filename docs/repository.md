@@ -18,6 +18,7 @@ gh repo edit DamTchorzewski/email-footer-generator --homepage https://email-foot
 
 ## Before going public (v1.0.0)
 
-- [ ] Secret scan of the whole history (`gitleaks git --log-opts=--all`).
-- [ ] Screenshots, hero GIF and social preview from the real app (never the design mock-ups).
+- [x] Secret scan of the whole history (`gitleaks git --log-opts=--all`), clean on 2026-12-15; CI repeats it.
+- [x] Screenshots, hero GIF and social preview from the real app (never the design mock-ups).
+- [ ] Upload `docs/images/social-preview.png` in Settings → General → Social preview.
 - [ ] Lighthouse on the live demo; tag `v1.0.0` after the owner's "wydanie".
