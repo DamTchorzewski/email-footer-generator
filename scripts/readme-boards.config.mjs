@@ -1,4 +1,4 @@
-// Boards for the README (see scripts/readme-boards.mjs): Footmark palette, ink navy with violet and teal.
+// Boards for the README (see scripts/readme-showcase.mjs): Footmark palette, ink navy with violet and teal.
 export default {
   name: "Footmark",
   tagline: "An e-mail signature studio that runs in your browser",
