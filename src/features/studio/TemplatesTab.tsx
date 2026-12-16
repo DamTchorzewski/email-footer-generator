@@ -44,7 +44,7 @@ export function TemplatesTab() {
       <p className="text-sm text-dim">
         Six layouts built from plain tables, so they hold together in Outlook and on phones.
       </p>
-      <div role="radiogroup" aria-label="Layout" className="grid grid-cols-2 gap-3">
+      <div role="radiogroup" aria-label="Layout" className="grid grid-cols-2 gap-3 @xl:grid-cols-3">
         {TEMPLATES.map((t) => {
           const active = t.id === current;
           return (

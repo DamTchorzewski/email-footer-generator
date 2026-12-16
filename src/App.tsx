@@ -4,14 +4,14 @@ import { LinterCard } from "./features/export/LinterCard";
 import { Toast } from "./features/export/Toast";
 import { Simulator } from "./features/simulator/Simulator";
 import { Header } from "./features/studio/Header";
-import { StudioNav, StudioSections, StudioTabs } from "./features/studio/StudioPanel";
+import { StudioTabs } from "./features/studio/StudioPanel";
 import { useMedia, WIDE } from "./features/useMedia";
 import { useStartup } from "./features/useStartup";
 import { useStickyTop } from "./features/useStickyTop";
 
 /**
- * Wide screens: section nav | all sections in the page scroll | preview pinned on the right. Narrower screens: the
- * sections as tabs above (or beside) the preview. No scroll area inside a column.
+ * Wide screens: the studio (its sections as tabs) | the preview pinned on the right, split by a line. Narrower
+ * screens: the same tabs above (or beside) the preview. No scroll area inside a column.
  */
 export function App() {
   useStartup();
@@ -28,11 +28,17 @@ export function App() {
       {wide ? (
         <main
           id="main"
-          className="mx-auto grid w-full max-w-[1680px] flex-1 grid-cols-[200px_minmax(0,440px)_minmax(0,1fr)] items-start gap-8 px-6 py-6"
+          className="mx-auto grid w-full max-w-[1680px] flex-1 grid-cols-[minmax(0,46rem)_minmax(0,1fr)] items-stretch"
         >
-          <StudioNav />
-          <StudioSections />
-          <div ref={right} className="sticky flex min-w-0 flex-col gap-4" style={{ top }}>
+          <div className="min-w-0 border-r border-line px-8 py-7">
+            <StudioTabs />
+          </div>
+          <div
+            ref={right}
+            className="sticky flex min-w-0 flex-col gap-5 self-start px-8 py-7"
+            style={{ top }}
+          >
+            <h2 className="text-lg font-semibold tracking-tight">Live preview and compatibility</h2>
             <LinterCard />
             <Simulator />
           </div>

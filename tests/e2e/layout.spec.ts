@@ -18,16 +18,14 @@ test("no scroll box inside the page: one page scroll", async ({ page }) => {
   expect(boxes).toEqual([]);
 });
 
-test("wide screens: the section nav jumps to a section and keeps the preview in view", async ({
+test("wide screens: the studio tabs switch a section and keep the preview in view", async ({
   page,
 }, info) => {
   test.skip(info.project.name !== "desktop", "wide layout only");
   await openStudio(page);
-  const nav = page.getByRole("navigation", { name: "Studio sections" });
-  await nav.getByRole("link", { name: /^UTM/ }).focus();
-  await page.keyboard.press("Enter");
-  await expect(page.getByRole("heading", { name: "UTM", level: 3 })).toBeFocused();
-  await expect(nav.getByRole("link", { name: /^UTM/ })).toHaveAttribute("aria-current", "location");
+  const tabs = page.getByRole("tablist", { name: "Studio sections" });
+  await tabs.getByRole("tab", { name: /^UTM/ }).click();
+  await expect(tabs.getByRole("tab", { name: /^UTM/ })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("button", { name: "Copy signature" })).toBeInViewport();
   await expect(page.getByTestId("mail-window")).toBeInViewport();
 });

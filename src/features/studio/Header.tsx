@@ -1,14 +1,16 @@
-import { GitFork, Redo2, RotateCcw, Undo2 } from "lucide-react";
+import { GitFork, Redo2, RotateCcw, Undo2, Users } from "lucide-react";
 import { useStore } from "zustand";
 import { Button } from "@/components/ui/button";
 import { PRODUCT_NAME, REPO_URL } from "@/config/product";
 import { useStudio } from "@/state/store";
+import { useTeam } from "@/state/team";
 
 export function Header() {
   const reset = useStudio((s) => s.reset);
   const canUndo = useStore(useStudio.temporal, (s) => s.pastStates.length > 0);
   const canRedo = useStore(useStudio.temporal, (s) => s.futureStates.length > 0);
   const { undo, redo } = useStudio.temporal.getState();
+  const people = useTeam((s) => s.csv?.rows.length ?? 0);
 
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur">
@@ -24,7 +26,17 @@ export function Header() {
         <span className="hidden rounded-full border border-line-strong px-2.5 py-0.5 font-mono text-[11px] text-dim md:inline">
           v{__APP_VERSION__} · open source · runs in your browser
         </span>
-        <div className="ml-auto flex items-center gap-1">
+        {people ? (
+          <span className="ml-auto hidden items-center gap-2 rounded-full border border-teal/40 bg-teal/10 px-3 py-1 text-xs font-medium text-fg md:inline-flex">
+            <Users aria-hidden className="size-3.5 text-teal" />
+            Team CSV: {people} {people === 1 ? "person" : "people"} loaded
+          </span>
+        ) : null}
+        <div
+          className={
+            people ? "ml-auto flex items-center gap-1 md:ml-2" : "ml-auto flex items-center gap-1"
+          }
+        >
           <Button
             size="icon"
             variant="ghost"
