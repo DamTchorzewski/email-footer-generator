@@ -1,6 +1,6 @@
 // Raw screenshots for the README boards: desktop at 1440x900 scale 2, phone at 390x844 scale 3, dark theme,
 // the built-in sample signature. Run: pnpm readme:shots (live site; SITE_URL=http://localhost:4173 for a local
-// preview), then pnpm readme:boards.
+// preview), then pnpm readme:showcase.
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
