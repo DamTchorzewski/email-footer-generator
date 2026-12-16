@@ -6,7 +6,14 @@ export const Tabs = T.Root;
 
 export function TabsList({ className, ...props }: ComponentProps<typeof T.List>) {
   return (
-    <T.List className={cn("flex flex-wrap gap-x-1 border-b border-line", className)} {...props} />
+    <T.List
+      className={cn(
+        // Tighter tabs on a phone so the five sections fit one row (the page has no inner scroll boxes).
+        "flex flex-wrap border-b border-line sm:gap-x-1",
+        className,
+      )}
+      {...props}
+    />
   );
 }
 
@@ -14,7 +21,7 @@ export function TabsTrigger({ className, ...props }: ComponentProps<typeof T.Tri
   return (
     <T.Trigger
       className={cn(
-        "-mb-px border-b-2 border-transparent px-3 py-2.5 text-sm font-medium whitespace-nowrap text-dim transition-colors hover:text-fg data-[state=active]:border-violet-soft data-[state=active]:text-fg",
+        "-mb-px border-b-2 border-transparent px-2 py-2.5 text-[0.8125rem] font-medium whitespace-nowrap text-dim transition-colors hover:text-fg data-[state=active]:border-violet-soft data-[state=active]:text-fg sm:px-3 sm:text-sm",
         className,
       )}
       {...props}
