@@ -12,7 +12,7 @@ Table HTML that holds together in Gmail, Outlook and Apple Mail, a live client s
   <img alt="PWA offline" src="https://img.shields.io/badge/PWA-offline-7c5cff?style=flat">
 </p>
 
-<p align="center"><img src="docs/images/boards/hero.png" alt="Footmark on a laptop and a phone: the layout picker, the compatibility check and a signature in the Gmail preview" width="100%"></p>
+<p align="center"><img src="docs/images/showcase.gif" alt="Footmark on a laptop and a phone: the studio, content, styling, the team roster, UTM links and the dark preview" width="100%"></p>
 
 ## Features
 
@@ -36,21 +36,6 @@ Table HTML that holds together in Gmail, Outlook and Apple Mail, a live client s
   file, a share link that holds the whole design, saved designs in this browser, JSON import and export.
 - **Images**: a link check with the real size and a retina hint, and a cropper that saves a 2x PNG to host yourself.
 - **Paste guides** for Gmail, Outlook New, Outlook Classic, Apple Mail and Thunderbird; undo and redo; WCAG 2.2 AA.
-
-## Screenshots
-
-<p align="center"><img src="docs/images/hero.gif" alt="Footmark: a layout is picked, the name and title are typed, two colour palettes are tried, the preview switches between Gmail, Outlook Classic, Apple Mail and dark mode, then a team CSV is loaded and tracking labels are added" width="100%"></p>
-
-<p align="center"><img src="docs/images/boards/styling.png" alt="Colour palettes: Ocean blue picked, with fine-tune colours, fonts and the Gmail preview" width="100%"></p>
-
-<p align="center"><img src="docs/images/boards/content.png" alt="The content form: person, contact and company, next to the compatibility check and the preview" width="100%"></p>
-
-<p align="center"><img src="docs/images/boards/utm.png" alt="Tracking labels turned on for the website and the button, with an example link" width="100%"></p>
-
-<p align="center"><img src="docs/images/boards/phones.png" alt="Footmark on three phones: the layouts, the palettes and the live preview" width="100%"></p>
-
-All names, addresses and numbers in the images are invented. Regenerate them with `pnpm readme:shots` and
-`pnpm readme:boards`.
 
 ## How it compares
 
@@ -102,7 +87,7 @@ See [CONTRIBUTING.md](.github/CONTRIBUTING.md), the [code of conduct](.github/CO
 
 ---
 
-<p align="center"><a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/company-dark.svg"><img src="docs/images/damreboot/company-light.svg" alt="damreboot.pl: company website" height="36"></picture></a><a href="https://www.linkedin.com/in/damian-tchorzewski-3b2388275/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/linkedin-dark.svg"><img src="docs/images/damreboot/linkedin-light.svg" alt="LinkedIn: let's connect" height="36"></picture></a><a href="mailto:damianchabracki@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/email-dark.svg"><img src="docs/images/damreboot/email-light.svg" alt="E-mail: write to me" height="36"></picture></a><a href="https://github.com/DamTchorzewski/email-footer-generator/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/release-dark.svg"><img src="docs/images/damreboot/release-light.svg" alt="MIT licence and the latest release" height="36"></picture></a></p>
+<p align="center"><a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/company-dark.svg"><img src="docs/images/damreboot/company-light.svg" alt="damreboot.pl: company website" height="36"></picture></a><a href="https://www.linkedin.com/in/damian-tchorzewski-3b2388275/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/linkedin-dark.svg"><img src="docs/images/damreboot/linkedin-light.svg" alt="LinkedIn: let's connect" height="36"></picture></a><a href="mailto:damianchabracki@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/email-dark.svg"><img src="docs/images/damreboot/email-light.svg" alt="E-mail: write to me" height="36"></picture></a><a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/license-dark.svg"><img src="docs/images/damreboot/license-light.svg" alt="MIT License" height="36"></picture></a><a href="https://github.com/DamTchorzewski/email-footer-generator/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/version-dark.svg"><img src="docs/images/damreboot/version-light.svg" alt="Latest release v1.0.0" height="36"></picture></a></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/damreboot/engineered-dark.svg"><img src="docs/images/damreboot/engineered-light.svg" alt="" height="33" align="middle"></picture> Engineered by <b>Damian Chabracki</b> (DamReboot IT)
